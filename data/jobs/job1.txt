@@ -1,0 +1,3 @@
+Machine Learning Intern
+
+We are looking for a candidate with Python, machine learning, SQL, and data analysis experience. Knowledge of scikit-learn and model evaluation is preferred.

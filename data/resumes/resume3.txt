@@ -1,0 +1,4 @@
+Alex Brown
+Skills: Python, NLP, Transformers, PyTorch, Data Analysis
+Experience: Worked on text classification and resume screening using embeddings.
+Education: MS in Artificial Intelligence

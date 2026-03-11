@@ -1,0 +1,4 @@
+Michael Lee
+Skills: Python, Deep Learning, TensorFlow, Computer Vision
+Experience: Built image classification models for defect detection.
+Education: MS in Computer Vision

@@ -1,0 +1,4 @@
+Jane Smith
+Skills: Java, Spring Boot, APIs, MySQL
+Experience: Developed backend systems and REST APIs for web applications.
+Education: BS in Computer Science

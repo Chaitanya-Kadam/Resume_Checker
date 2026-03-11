@@ -1,0 +1,4 @@
+John Doe
+Skills: Python, Machine Learning, SQL, Pandas, Scikit-learn
+Experience: Built a customer churn prediction model and created dashboards for analysis.
+Education: MS in Data Science
